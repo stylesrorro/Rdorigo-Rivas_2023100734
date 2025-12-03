@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Venta de Ganado Vacuno</title>
+</head>
+<body>
+    <header>
+        <h1>Venta de Ganado Vacuno</h1>
+    </header>
+    <main>
+        <section class="lotes">
+            {% for lote in lotes %}
+                <div class="lote">
+                    <h2>{{ lote.tipo }}</h2>
+                    <img src="{{ lote.imagen }}" alt="{{ lote.tipo }}" />
+                    <p class="descripcion">{{ lote.descripcion }}</p>
+                    <p><strong>Cantidad:</strong> {{ lote.cantidad }}</p>
+                    <p><strong>Precio:</strong> ${{ lote.precio }}</p>
+                </div>
+            {% endfor %}
+        </section>
+        <section class="contacto">
+            <h2>Solicitar Información</h2>
+            <form action="/contact" method="post">
+                <input type="text" name="nombre" placeholder="Nombre y Apellido" required>
+                <input type="email" name="correo" placeholder="Correo" required>
+                <input type="tel" name="celular" placeholder="Celular" required>
+                <input type="text" name="horario" placeholder="Horario para llamar" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Venta de Ganado Vacuno. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

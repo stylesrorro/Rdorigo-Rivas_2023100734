@@ -1,0 +1,103 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #bc1d1d;
+    color: #333;
+}
+
+header {
+    background: #4CAF50; /* Color verde */
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.lotes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.lote {
+    background: rgb(165, 187, 41);
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 30%;
+    text-align: center;
+    transition: transform 0.2s; /* Efecto de hover */
+}
+
+.lote:hover {
+    transform: scale(1.05);
+}
+
+.lote img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.descripcion {
+    font-style: italic;
+    color: #555;
+}
+
+.contacto {
+    background: #4CAF50; /* Color verde */
+    color: #a01818;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.contacto h2 {
+    margin: 0 0 15px;
+}
+
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contacto input {
+    margin: 5px;
+    padding: 10px;
+    width: 80%;
+    border: none;
+    border-radius: 5px;
+}
+
+.contacto button {
+    padding: 10px;
+    background: #e8491d; /* Color rojo */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contacto button:hover {
+    background: #0d1b97; /* Color rojo oscuro */
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #219925; /* Color verde */
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
